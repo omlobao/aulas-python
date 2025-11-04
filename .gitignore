@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+# VSCode
+.vscode/
+# Byte-compiled / optimized / DLL files
+# Local virtualenv
